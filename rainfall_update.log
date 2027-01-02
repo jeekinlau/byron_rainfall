@@ -835,3 +835,33 @@ The following object is masked from ‘package:plotly’:
 
 No encoding supplied: defaulting to UTF-8.
 No encoding supplied: defaulting to UTF-8.
+HEAD is now at ecc094d Auto-update rainfall data 2027-01-01 06:10:03
+Loading required package: ggplot2
+
+Attaching package: ‘plotly’
+
+The following object is masked from ‘package:ggplot2’:
+
+    last_plot
+
+The following object is masked from ‘package:stats’:
+
+    filter
+
+The following object is masked from ‘package:graphics’:
+
+    layout
+
+
+Attaching package: ‘httr’
+
+The following object is masked from ‘package:plotly’:
+
+    config
+
+No encoding supplied: defaulting to UTF-8.
+No encoding supplied: defaulting to UTF-8.
+Error in `levels<-`(`*tmp*`, value = as.character(levels)) : 
+  factor level [7] is duplicated
+Calls: factor
+Execution halted
